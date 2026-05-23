@@ -1,0 +1,10 @@
+Objects/
+Listings/
+*.obj
+*.lst
+*.m51
+*.lnp
+*.build_log.htm
+*.uvgui.*
+*.bak
+*.hex
